@@ -1,9 +1,9 @@
-<h1>Hi, I'm Abdullah! <br/><a href="https://github.com/Ab-Shakoor">Aspiring IT Professional</a>
-<h2>👨‍💻 IT Projects:</h2>
+<h1>Hi, I'm Abdullah! <br/>
+<h2>👨‍💻 Projects:</h2>
 
-- <b>[Configuring an Active Directory Home Lab](https://github.com/Ab-Shakoor/Active-Directory-Lab)</b>
-- <b>[Performing Common Help Desk Tasks](https://github.com/Ab-Shakoor/ad-helpdesk-tasks)</b>
-- <b>[Managing File Permissions in Linux](https://github.com/Ab-Shakoor/Manage-File-Permissions-Linux)</b>
+- <b>Redacted</b>
+- <b>Redacted</b>
+- <b>Redacted</b>
 
 <h2>Certifications</h2>
 
